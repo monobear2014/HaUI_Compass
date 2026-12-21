@@ -1,5 +1,5 @@
 # HaUI Compass
-
+.
 > **Know what to do next.**
 
 HaUI Compass is a planned adaptive AI learning companion for students at Hanoi University of Industry (HaUI). It is designed around a closed learning loop—plan, do, monitor, reflect, adapt, and plan again—to recommend a student's next best learning action and explain why it matters.
